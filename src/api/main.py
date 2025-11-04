@@ -12,7 +12,7 @@ from jose import jwt, jwk  # still needed if used in auth
 from jose.utils import base64url_decode
 
 from .api_config import settings
-from .routes import auth, tests, maintenance, surrogate_model
+from .routes import auth, tests, surrogate_model
 from .auth.cognito import get_cognito_login_url
 from .auth.dependency_functions import get_current_user
 
