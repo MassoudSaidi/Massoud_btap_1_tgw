@@ -84,7 +84,7 @@ jobs:
                 {name: "COGNITO_USER_POOL_ID", value: $COGNITO_USER_POOL_ID},
                 {name: "COGNITO_APP_CLIENT_ID", value: $COGNITO_APP_CLIENT_ID},
                 {name: "COGNITO_APP_PUBLIC_CLIENT_ID", value: $COGNITO_APP_PUBLIC_CLIENT_ID},
-                {name: "COGNTO_APP_CLIENT_SECRET", value: $COGNITO_APP_CLIENT_SECRET},
+                {name: "COGNITO_APP_CLIENT_SECRET", value: $COGNITO_APP_CLIENT_SECRET},
                 {name: "COGNITO_DOMAIN", value: $COGNITO_DOMAIN},
                 {name: "APP_BASE_URL", value: $APP_BASE_URL},
                 {name: "VERSION_STRING", value: $VERSION_STRING}
