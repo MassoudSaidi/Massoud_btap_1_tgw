@@ -50,7 +50,6 @@ templates = Jinja2Templates(directory=os.path.join(BASE_DIR, "static"))
 # --- Routers ---
 app.include_router(auth.router, prefix="/auth", tags=["Auth"])
 app.include_router(tests.router, prefix="/tests", tags=["Test"])
-app.include_router(maintenance.router, prefix="/maintenance", tags=["Maintenance"])
 app.include_router(surrogate_model.router, prefix="/surrogate_model", tags=["Surrogate Model"])
 
 # --- Health Check ---
